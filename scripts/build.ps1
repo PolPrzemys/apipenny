@@ -1169,6 +1169,27 @@ $RssSb = New-Object System.Text.StringBuilder
 [void]$RssSb.AppendLine("  <link>$(Xml-Escape $BaseUrl)/</link>")
 [void]$RssSb.AppendLine("  <description>$(Xml-Escape $Config.description)</description>")
 [void]$RssSb.AppendLine("  <lastBuildDate>$($NowUtc.ToString('r'))</lastBuildDate>")
+
+# Guaranteed 1-per-day rotating live snapshot (same daily GUID prevents duplicate posts across 12h runs)
+$dow = [int]$NowUtc.DayOfWeek
+$dailyThemes = @(
+    @{ title = "Free LLM APIs Today ($TodayStr): $($FreeModels.Count) Zero-Cost Models Live"; link = "$BaseUrl/free-models/"; desc = "Explore $($FreeModels.Count) free hosted AI API endpoints ranked by context window — updated live on ApiPenny. #AI #LLM #FreeAPI" },
+    @{ title = "Daily AI API Pricing Index ($TodayStr): $($Models.Count) Models Tracked"; link = "$BaseUrl/"; desc = "Cheapest paid model today: $($CheapestPaid.name) at $(Format-PerM $CheapestPaid.blended_per_m)/1M blended across $($ProviderNames.Count) providers. #AI #LLM" },
+    @{ title = "Cheapest Coding LLM APIs ($TodayStr) — Live Price Ranking"; link = "$BaseUrl/cheapest-coding-models/"; desc = "Compare $($CodingModels.Count) coding and agentic LLM APIs ranked cheapest per 1M tokens. #Coding #AI #LLM" },
+    @{ title = "How Much Is Your Monthly AI API Bill? ($TodayStr Calculator)"; link = "$BaseUrl/calculator/"; desc = "Compare monthly and annual token costs across $($Models.Count) live models and see exact switching savings. #AI #DevTools" },
+    @{ title = "Cheapest Vision & Multimodal LLM APIs ($TodayStr)"; link = "$BaseUrl/cheapest-vision-models/"; desc = "Live ranking of $($VisionModels.Count) image + text multimodal APIs sorted by lowest cost per 1M tokens. #AI #VisionAI" },
+    @{ title = "Largest Context Window LLMs ($TodayStr): Up to $(Format-Context $MaxContextModel.context_length) Tokens"; link = "$BaseUrl/longest-context-models/"; desc = "$($LongContextModels.Count) models with 200K to $(Format-Context $MaxContextModel.context_length) context windows for RAG and codebases. #AI #LLM" },
+    @{ title = "Cheapest Reasoning & Thinking LLM APIs ($TodayStr)"; link = "$BaseUrl/cheapest-reasoning-models/"; desc = "Compare live token prices across $($ReasoningModels.Count) reasoning and chain-of-thought models. #AI #Reasoning" }
+)
+$todayPick = $dailyThemes[$dow]
+[void]$RssSb.AppendLine("  <item>")
+[void]$RssSb.AppendLine("    <title>$(Xml-Escape $todayPick.title)</title>")
+[void]$RssSb.AppendLine("    <link>$(Xml-Escape $todayPick.link)</link>")
+[void]$RssSb.AppendLine("    <guid isPermaLink=`"false`">daily-snapshot-$TodayStr</guid>")
+[void]$RssSb.AppendLine("    <pubDate>$($NowUtc.ToString('r'))</pubDate>")
+[void]$RssSb.AppendLine("    <description>$(Xml-Escape $todayPick.desc)</description>")
+[void]$RssSb.AppendLine("  </item>")
+
 foreach ($ev in ($Changelog | Select-Object -First 20)) {
     $itemSlug = Make-Slug ([string]$ev.model_id)
     $itemLink = "$BaseUrl/models/$itemSlug/"
