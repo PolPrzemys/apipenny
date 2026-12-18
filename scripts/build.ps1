@@ -381,6 +381,10 @@ function Render-Page {
     }
 
     $adsHead = Get-HeadAdsHtml
+    $gsvMeta = ""
+    if (-not [string]::IsNullOrWhiteSpace([string]$Config.googleSiteVerification)) {
+        $gsvMeta = '<meta name="google-site-verification" content="' + (Html-Escape ([string]$Config.googleSiteVerification)) + '">'
+    }
 
     return @"
 <!DOCTYPE html>
@@ -390,6 +394,7 @@ function Render-Page {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>$(Html-Escape $Title)</title>
   <meta name="description" content="$(Html-Escape $Description)">
+  $gsvMeta
   <link rel="canonical" href="$(Html-Escape $canonical)">
   <meta property="og:title" content="$(Html-Escape $Title)">
   <meta property="og:description" content="$(Html-Escape $Description)">

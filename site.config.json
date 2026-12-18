@@ -6,6 +6,7 @@
   "apiEndpoint": "https://openrouter.ai/api/v1/models",
   "maxModelPages": 180,
   "maxComparePairs": 24,
+  "googleSiteVerification": "",
   "monetization": {
     "adsensePublisherId": "",
     "adsenseSlotTop": "",
