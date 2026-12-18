@@ -14,30 +14,30 @@
     "ethicalAdsPublisher": "",
     "sponsorBanner": {
       "enabled": true,
-      "badge": "Recommended",
-      "headline": "Deploy AI Apps & Self-Host Open-Source LLMs on Fast Cloud GPUs",
-      "description": "Compare serverless APIs with dedicated GPU instances when your monthly token spend grows.",
-      "ctaText": "Explore GPU Hosting",
-      "ctaUrl": "https://www.runpod.io/?ref=YOUR_AFFILIATE_ID"
+      "badge": "Featured AI Automation",
+      "headline": "Automate OpenAI, Claude, Gemini & DeepSeek Workflows Visually",
+      "description": "Connect the cheapest LLM APIs from this index to 2,000+ apps with Make.com — start building AI agents for free.",
+      "ctaText": "Try Make Free",
+      "ctaUrl": "https://www.make.com/en/register?pc=apipenny"
     },
     "affiliateLinks": [
       {
+        "name": "Make.com",
+        "tagline": "Automate OpenAI, Claude, Gemini & DeepSeek across 2,000+ apps (free plan)",
+        "cta": "Start Free",
+        "url": "https://www.make.com/en/register?pc=apipenny"
+      },
+      {
+        "name": "Make AI Agents",
+        "tagline": "Build visual multi-step AI pipelines & chatbots without writing boilerplate",
+        "cta": "Build AI Agent",
+        "url": "https://www.make.com/en/register?pc=apipenny"
+      },
+      {
         "name": "OpenRouter",
-        "tagline": "One unified API for 200+ models including free tiers",
+        "tagline": "One unified API key for 400+ models including free-tier endpoints",
         "cta": "Get API Key",
         "url": "https://openrouter.ai/"
-      },
-      {
-        "name": "RunPod",
-        "tagline": "On-demand cloud GPUs for hosting DeepSeek, Llama & Qwen",
-        "cta": "Launch GPU",
-        "url": "https://www.runpod.io/"
-      },
-      {
-        "name": "DigitalOcean",
-        "tagline": "Simple cloud hosting & managed GPUs for AI apps",
-        "cta": "Claim Free Credit",
-        "url": "https://www.digitalocean.com/"
       }
     ]
   }
