@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  TokenPulse Automated Data Fetcher & Programmatic Static Site Generator
+  ApiPenny Automated Data Fetcher & Programmatic Static Site Generator
   Zero-dependency PowerShell script compatible with Windows PowerShell 5.1 and PowerShell 7 (pwsh on Linux/GitHub Actions).
 
 .EXAMPLE
@@ -191,7 +191,7 @@ $DataSourceLabel = if ($null -ne $ExistingRaw.source) { [string]$ExistingRaw.sou
 if ($FetchLive) {
     Write-Host "Fetching live pricing from $($Config.apiEndpoint)..."
     try {
-        $resp = Invoke-RestMethod -Uri $Config.apiEndpoint -Method Get -TimeoutSec 40 -Headers @{ "User-Agent" = "TokenPulse-Bot/1.0" }
+        $resp = Invoke-RestMethod -Uri $Config.apiEndpoint -Method Get -TimeoutSec 40 -Headers @{ "User-Agent" = "ApiPenny-Bot/1.0" }
         if ($null -ne $resp -and $null -ne $resp.data -and $resp.data.Count -gt 10) {
             $ActiveRawData = $resp.data
             $DataSourceLabel = "OpenRouter Public API (Live)"
@@ -377,7 +377,7 @@ function Render-Page {
 
     $dataScript = ""
     if ($IncludeModelsData) {
-        $dataScript = '<script>window.TOKENPULSE_MODELS=' + $ModelsJsJson + ';</script>'
+        $dataScript = '<script>window.APIPENNY_MODELS=' + $ModelsJsJson + ';</script>'
     }
 
     $adsHead = Get-HeadAdsHtml

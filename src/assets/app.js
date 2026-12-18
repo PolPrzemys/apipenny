@@ -29,9 +29,9 @@
   // 1. Live Interactive Model Table (Homepage & Provider Pages)
   function initTable() {
     var tableBody = document.getElementById("models-tbody");
-    if (!tableBody || !window.TOKENPULSE_MODELS) return;
+    if (!tableBody || !window.APIPENNY_MODELS) return;
 
-    var models = window.TOKENPULSE_MODELS.slice();
+    var models = window.APIPENNY_MODELS.slice();
     var searchEl = document.getElementById("search-input");
     var providerEl = document.getElementById("provider-filter");
     var sortEl = document.getElementById("sort-select");
@@ -131,9 +131,9 @@
   // 2. Interactive Multi-Model Cost Calculator
   function initCalculator() {
     var calcRoot = document.getElementById("token-calculator");
-    if (!calcRoot || !window.TOKENPULSE_MODELS) return;
+    if (!calcRoot || !window.APIPENNY_MODELS) return;
 
-    var models = window.TOKENPULSE_MODELS;
+    var models = window.APIPENNY_MODELS;
     var modelAEl = document.getElementById("calc-model-a");
     var modelBEl = document.getElementById("calc-model-b");
     var reqEl = document.getElementById("calc-req");
@@ -222,7 +222,7 @@
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
         a.href = url;
-        a.download = "tokenpulse-cost-comparison.csv";
+        a.download = "apipenny-cost-comparison.csv";
         a.click();
         URL.revokeObjectURL(url);
       });

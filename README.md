@@ -1,4 +1,4 @@
-# TokenPulse — $0 Auto-Updating AI Pricing & Cost Calculator Site
+# ApiPenny — $0 Auto-Updating AI Pricing & Cost Calculator Site
 
 A **100% free, zero-maintenance programmatic static site** that tracks live AI/LLM API pricing, builds SEO pages for every model & head-to-head comparison, calculates monthly API bills, and updates itself automatically every 12 hours via **GitHub Actions + GitHub Pages**.
 
@@ -19,10 +19,10 @@ A **100% free, zero-maintenance programmatic static site** that tracks live AI/L
 ## 10-Minute $0 Launch Checklist
 
 ### 1. Push to GitHub (Free)
-Create a new **public** repository named `tokenpulse` on GitHub (free GitHub Pages requires a public repo on the free plan), then run in this folder:
+Create a new **public** repository named `apipenny` on GitHub (free GitHub Pages requires a public repo on the free plan), then run in this folder:
 
 ```powershell
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/tokenpulse.git
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/apipenny.git
 git branch -M main
 git push -u origin main
 ```
@@ -31,11 +31,11 @@ git push -u origin main
 1. Open your repo on GitHub → **Settings** → **Pages**.
 2. Under **Build and deployment → Source**, select **GitHub Actions**.
 3. Go to the **Actions** tab → click **Auto-Update AI Pricing & Deploy Site** → **Run workflow**.
-4. In ~30 seconds, your live site will be online at `https://YOUR_GITHUB_USERNAME.github.io/tokenpulse/` and will auto-update itself every 12 hours forever.
+4. In ~30 seconds, your live site will be online at `https://YOUR_GITHUB_USERNAME.github.io/apipenny/` and will auto-update itself every 12 hours forever.
 
 ### 3. Submit to Google Search Console (Free Organic Traffic)
 1. Go to [Google Search Console](https://search.google.com/search-console) and add your site URL.
-2. Submit your sitemap URL: `https://YOUR_GITHUB_USERNAME.github.io/tokenpulse/sitemap.xml`.
+2. Submit your sitemap URL: `https://YOUR_GITHUB_USERNAME.github.io/apipenny/sitemap.xml`.
 
 ### 4. Plug In Free Monetization (`site.config.json`)
 Edit `site.config.json` once you sign up for free affiliate/ad programs and push — GitHub Actions automatically injects them across every page:
@@ -46,7 +46,7 @@ Edit `site.config.json` once you sign up for free affiliate/ad programs and push
   - **EthicalAds** (great for developer/AI traffic): paste your publisher slug in `monetization.ethicalAdsPublisher`.
 
 ### 5. Optional: $0 Auto-Posting Traffic Loop
-Connect `https://YOUR_GITHUB_USERNAME.github.io/tokenpulse/feed.xml` to a free RSS-to-social applet (IFTTT, dlvr.it, or Bluesky/X RSS bridge). Whenever a new AI model launches or drops in price, it posts automatically with a link back to your page.
+Connect `https://YOUR_GITHUB_USERNAME.github.io/apipenny/feed.xml` to a free RSS-to-social applet (IFTTT, dlvr.it, or Bluesky/X RSS bridge). Whenever a new AI model launches or drops in price, it posts automatically with a link back to your page.
 
 ---
 
