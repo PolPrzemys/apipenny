@@ -385,6 +385,10 @@ function Render-Page {
     if (-not [string]::IsNullOrWhiteSpace([string]$Config.googleSiteVerification)) {
         $gsvMeta = '<meta name="google-site-verification" content="' + (Html-Escape ([string]$Config.googleSiteVerification)) + '">'
     }
+    $bingMeta = ""
+    if (-not [string]::IsNullOrWhiteSpace([string]$Config.bingSiteVerification)) {
+        $bingMeta = '<meta name="msvalidate.01" content="' + (Html-Escape ([string]$Config.bingSiteVerification)) + '">'
+    }
 
     return @"
 <!DOCTYPE html>
@@ -395,6 +399,7 @@ function Render-Page {
   <title>$(Html-Escape $Title)</title>
   <meta name="description" content="$(Html-Escape $Description)">
   $gsvMeta
+  $bingMeta
   <link rel="canonical" href="$(Html-Escape $canonical)">
   <meta property="og:title" content="$(Html-Escape $Title)">
   <meta property="og:description" content="$(Html-Escape $Description)">
