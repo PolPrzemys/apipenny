@@ -38,10 +38,19 @@
     var freeBtn = document.getElementById("filter-free");
     var visionBtn = document.getElementById("filter-vision");
     var countEl = document.getElementById("visible-count");
+    var footerEl = document.getElementById("table-footer");
     var basePath = document.body.getAttribute("data-root") || "./";
 
     var freeOnly = false;
     var visionOnly = false;
+    var INITIAL_LIMIT = 15;
+    var STEP_LIMIT = 25;
+    var displayLimit = INITIAL_LIMIT;
+
+    function resetAndRender() {
+      displayLimit = INITIAL_LIMIT;
+      render();
+    }
 
     function render() {
       var q = (searchEl ? searchEl.value : "").trim().toLowerCase();
@@ -78,16 +87,19 @@
         }
       });
 
+      var visible = filtered.slice(0, displayLimit);
+
       if (countEl) {
-        countEl.textContent = filtered.length + " of " + models.length + " models";
+        countEl.textContent = "Showing " + visible.length + " of " + filtered.length + " models";
       }
 
       if (!filtered.length) {
         tableBody.innerHTML = '<tr><td colspan="6" class="muted" style="text-align:center;padding:24px;">No models match those filters.</td></tr>';
+        if (footerEl) footerEl.innerHTML = "";
         return;
       }
 
-      var html = filtered.map(function (m) {
+      var html = visible.map(function (m) {
         var badges = "";
         if (m.is_free) badges += ' <span class="pill pill-free">FREE</span>';
         if (m.has_vision) badges += ' <span class="pill pill-vision">Vision</span>';
@@ -105,23 +117,56 @@
       }).join("");
 
       tableBody.innerHTML = html;
+
+      if (footerEl) {
+        var remaining = filtered.length - visible.length;
+        if (remaining > 0) {
+          var nextStep = Math.min(STEP_LIMIT, remaining);
+          footerEl.innerHTML =
+            '<span class="muted">Showing ' + visible.length + " of " + filtered.length + " matching models</span>" +
+            '<div class="table-footer-actions">' +
+            '<button id="btn-show-more" class="btn btn-primary" type="button">Show ' + nextStep + " More</button>" +
+            '<button id="btn-show-all" class="btn btn-ghost" type="button">Show All (' + filtered.length + ")</button>" +
+            "</div>";
+          document.getElementById("btn-show-more").addEventListener("click", function () {
+            displayLimit += STEP_LIMIT;
+            render();
+          });
+          document.getElementById("btn-show-all").addEventListener("click", function () {
+            displayLimit = filtered.length;
+            render();
+          });
+        } else if (filtered.length > INITIAL_LIMIT) {
+          footerEl.innerHTML =
+            '<span class="muted">Showing all ' + filtered.length + " models</span>" +
+            '<div class="table-footer-actions">' +
+            '<button id="btn-collapse" class="btn btn-ghost" type="button">Show Less</button>' +
+            "</div>";
+          document.getElementById("btn-collapse").addEventListener("click", function () {
+            displayLimit = INITIAL_LIMIT;
+            render();
+          });
+        } else {
+          footerEl.innerHTML = "";
+        }
+      }
     }
 
-    if (searchEl) searchEl.addEventListener("input", render);
-    if (providerEl) providerEl.addEventListener("change", render);
-    if (sortEl) sortEl.addEventListener("change", render);
+    if (searchEl) searchEl.addEventListener("input", resetAndRender);
+    if (providerEl) providerEl.addEventListener("change", resetAndRender);
+    if (sortEl) sortEl.addEventListener("change", resetAndRender);
     if (freeBtn) {
       freeBtn.addEventListener("click", function () {
         freeOnly = !freeOnly;
         freeBtn.classList.toggle("active", freeOnly);
-        render();
+        resetAndRender();
       });
     }
     if (visionBtn) {
       visionBtn.addEventListener("click", function () {
         visionOnly = !visionOnly;
         visionBtn.classList.toggle("active", visionOnly);
-        render();
+        resetAndRender();
       });
     }
 

@@ -352,9 +352,31 @@ a:hover {
 
 /* Table */
 .table-wrap {
-  overflow-x: auto;
+  overflow: auto;
+  max-height: 600px;
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
+}
+
+.table-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.table-footer-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.scroll-grid {
+  max-height: 360px;
+  overflow-y: auto;
+  padding-right: 4px;
 }
 
 table {
@@ -372,6 +394,9 @@ td {
 }
 
 th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
   background: var(--bg-elevated);
   color: var(--text-muted);
   font-size: 0.78rem;

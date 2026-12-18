@@ -663,8 +663,10 @@ $(Get-AdSlotHtml $Config.monetization.adsenseSlotTop)
       <tbody id="models-tbody"></tbody>
     </table>
   </div>
+  <div id="table-footer" class="table-footer"></div>
 </section>
 
+$(Get-AffiliateCardsHtml)
 $(Get-CalculatorWidgetHtml $false)
 $(Get-AdSlotHtml $Config.monetization.adsenseSlotMid)
 
@@ -696,7 +698,7 @@ $(Get-AdSlotHtml $Config.monetization.adsenseSlotMid)
     <h2>Browse by AI Provider</h2>
     <span class="muted">$($ProviderNames.Count) providers tracked</span>
   </div>
-  <div class="card-grid">$($ProviderCards.ToString())</div>
+  <div class="card-grid scroll-grid">$($ProviderCards.ToString())</div>
 </section>
 
 <section class="panel">
@@ -706,8 +708,6 @@ $(Get-AdSlotHtml $Config.monetization.adsenseSlotMid)
   </div>
   <ul class="changelog-list">$($ChangelogHtml.ToString())</ul>
 </section>
-
-$(Get-AffiliateCardsHtml)
 "@
 
 $HomeJsonLd = (@{
