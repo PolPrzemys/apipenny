@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:10:20Z",
+  "updated_at": "2026-12-18T12:15:59Z",
   "source": "OpenRouter Public API (Live)",
   "data": [
     {
@@ -37294,9 +37294,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000058",
-        "completion": "0.000000086",
-        "input_cache_read": "0.000000053"
+        "prompt": "0.000000074",
+        "completion": "0.000000109",
+        "input_cache_read": "0.000000067"
       },
       "top_provider": {
         "context_length": 262144,
