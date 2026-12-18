@@ -589,6 +589,46 @@ tbody tr:hover {
   text-align: center;
 }
 
+/* FAQ Rich Section */
+.faq-list {
+  display: grid;
+  gap: 10px;
+}
+
+details.faq-item {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 13px 16px;
+}
+
+details.faq-item summary {
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+details.faq-item summary::after {
+  content: "+";
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 1.1rem;
+}
+
+details.faq-item[open] summary::after {
+  content: "-";
+}
+
+details.faq-item p {
+  margin-top: 9px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);

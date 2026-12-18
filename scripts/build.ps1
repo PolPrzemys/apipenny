@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
   ApiPenny Automated Data Fetcher & Programmatic Static Site Generator
   Zero-dependency PowerShell script compatible with Windows PowerShell 5.1 and PowerShell 7 (pwsh on Linux/GitHub Actions).
@@ -665,6 +665,21 @@ $(Get-AdSlotHtml $Config.monetization.adsenseSlotMid)
 
 <section class="panel">
   <div class="panel-header">
+    <h2>Curated API Rankings &amp; Guides</h2>
+    <span class="muted">Auto-updated high-intent pricing leaderboards</span>
+  </div>
+  <div class="card-grid">
+    <a class="link-card" href="free-models/index.html"><h3>Best Free LLM APIs</h3><p>$($FreeModels.Count) zero-cost hosted models ranked by context</p></a>
+    <a class="link-card" href="cheapest-vision-models/index.html"><h3>Cheapest Vision APIs</h3><p>Lowest-cost multimodal image + text models</p></a>
+    <a class="link-card" href="cheapest-coding-models/index.html"><h3>Cheapest Coding LLMs</h3><p>Best value APIs for code generation &amp; agents</p></a>
+    <a class="link-card" href="cheapest-reasoning-models/index.html"><h3>Cheapest Reasoning APIs</h3><p>Thinking &amp; chain-of-thought models ranked by price</p></a>
+    <a class="link-card" href="longest-context-models/index.html"><h3>Largest Context Models</h3><p>200K to 2M+ token context windows for RAG &amp; docs</p></a>
+    <a class="link-card" href="calculator/index.html"><h3>Monthly Cost Calculator</h3><p>Estimate API bills &amp; export full CSV comparisons</p></a>
+  </div>
+</section>
+
+<section class="panel">
+  <div class="panel-header">
     <h2>Popular Head-to-Head Price Comparisons</h2>
     <span class="muted">Exact token cost &amp; savings breakdowns</span>
   </div>
@@ -789,6 +804,71 @@ $(Get-AffiliateCardsHtml)
 
 Write-Utf8 (Join-Path (Join-Path $OutDir "free-models") "index.html") (Render-Page -Title "Best Free LLM APIs ($($NowUtc.Year)) - $($FreeModels.Count) Zero-Cost Models | $($Config.siteName)" -Description "Compare $($FreeModels.Count) free LLM API models including Gemini, DeepSeek R1, Llama, Mistral, and Qwen. Auto-updated every 12 hours." -RelPath "free-models/" -RootPrefix "../" -ActiveNav "free" -BodyHtml $FreeBody)
 
+# 6b. Generate HIGH-INTENT CATEGORY LEADERBOARD PAGES
+function Build-CategoryPage {
+    param(
+        [string]$Slug,
+        [string]$Breadcrumb,
+        [string]$Title,
+        [string]$H1,
+        [string]$Intro,
+        [string]$SortNote,
+        $Items
+    )
+    $catRows = New-Object System.Text.StringBuilder
+    foreach ($cm in ($Items | Select-Object -First 80)) {
+        $badges = ""
+        if ($cm.is_free) { $badges += ' <span class="pill pill-free">FREE</span>' }
+        if ($cm.has_vision) { $badges += ' <span class="pill pill-vision">Vision</span>' }
+        [void]$catRows.Append('<tr><td class="model-cell"><a class="model-name" href="../models/' + $cm.slug + '/index.html">' + (Html-Escape $cm.name) + $badges + '</a><span class="model-id">' + (Html-Escape $cm.id) + '</span></td><td><a class="pill pill-provider" href="../providers/' + $cm.provider_slug + '/index.html">' + (Html-Escape $cm.provider) + '</a></td><td class="mono">' + (Format-PerM $cm.prompt_per_m) + '</td><td class="mono">' + (Format-PerM $cm.completion_per_m) + '</td><td class="mono">' + (Format-PerM $cm.blended_per_m) + '</td><td class="mono">' + (Format-Context $cm.context_length) + '</td></tr>')
+    }
+    $catBody = @"
+<section class="hero">
+  <div class="breadcrumbs"><a href="../index.html">Home</a> / $(Html-Escape $Breadcrumb)</div>
+  <div class="hero-badge">&#9679; $($Items.Count) Matching Models &middot; Updated $UpdatedHuman</div>
+  <h1>$(Html-Escape $H1)</h1>
+  <p>$(Html-Escape $Intro)</p>
+</section>
+
+$(Get-SponsorBannerHtml)
+
+<section class="panel">
+  <div class="panel-header">
+    <h2>Live Ranked Table</h2>
+    <span class="muted">$(Html-Escape $SortNote)</span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Provider</th>
+          <th>Input / 1M</th>
+          <th>Output / 1M</th>
+          <th>Blended / 1M</th>
+          <th>Context</th>
+        </tr>
+      </thead>
+      <tbody>$($catRows.ToString())</tbody>
+    </table>
+  </div>
+</section>
+
+$(Get-AffiliateCardsHtml)
+"@
+    Write-Utf8 (Join-Path (Join-Path $OutDir $Slug) "index.html") (Render-Page -Title "$Title | $($Config.siteName)" -Description $Intro -RelPath "$Slug/" -RootPrefix "../" -ActiveNav "" -BodyHtml $catBody)
+}
+
+$VisionModels = @($Models | Where-Object { $_.has_vision } | Sort-Object blended_per_m, name)
+$CodingModels = @($Models | Where-Object { ($_.id + " " + $_.name + " " + $_.description) -match "(?i)(coder|codestral|code|claude|deepseek|gpt-4\.1|gpt-5|qwen3|devstral|o3|o4)" } | Sort-Object blended_per_m, name)
+$ReasoningModels = @($Models | Where-Object { ($_.id + " " + $_.name + " " + $_.description) -match "(?i)(reason|thinking|deepseek-r1|qwq|\bo1\b|\bo3\b|\bo4\b|grok|gemini-2\.5|claude-3\.7|claude-sonnet-4|claude-opus)" } | Sort-Object blended_per_m, name)
+$LongContextModels = @($Models | Where-Object { $_.context_length -ge 200000 } | Sort-Object -Property @{Expression="context_length";Descending=$true}, blended_per_m)
+
+Build-CategoryPage -Slug "cheapest-vision-models" -Breadcrumb "Cheapest Vision APIs" -Title "Cheapest Vision & Multimodal LLM APIs ($($NowUtc.Year))" -H1 "Cheapest Vision & Multimodal LLM APIs ($($NowUtc.Year))" -Intro "Live ranking of the lowest-cost AI APIs that accept image and multimodal inputs, sorted by blended USD per 1M tokens." -SortNote "Sorted cheapest first (blended / 1M)" -Items $VisionModels
+Build-CategoryPage -Slug "cheapest-coding-models" -Breadcrumb "Cheapest Coding LLMs" -Title "Cheapest Coding LLM APIs ($($NowUtc.Year))" -H1 "Cheapest Coding LLM APIs ($($NowUtc.Year))" -Intro "Compare API pricing across top coding, agentic engineering, and code-completion models — auto-updated every 12 hours." -SortNote "Sorted cheapest first (blended / 1M)" -Items $CodingModels
+Build-CategoryPage -Slug "cheapest-reasoning-models" -Breadcrumb "Cheapest Reasoning APIs" -Title "Cheapest Reasoning & Thinking LLM APIs ($($NowUtc.Year))" -H1 "Cheapest Reasoning & Thinking LLM APIs ($($NowUtc.Year))" -Intro "Live token pricing for chain-of-thought reasoning models including DeepSeek R1, OpenAI o3/o4, Gemini 2.5, Claude, and QwQ." -SortNote "Sorted cheapest first (blended / 1M)" -Items $ReasoningModels
+Build-CategoryPage -Slug "longest-context-models" -Breadcrumb "Largest Context Models" -Title "Largest Context Window LLM APIs ($($NowUtc.Year))" -H1 "Largest Context Window LLM APIs (200K - 2M+)" -Intro "Compare long-context AI models supporting 200K to 2M+ tokens for codebase indexing, PDF analysis, and RAG pipelines." -SortNote "Sorted by largest context window" -Items $LongContextModels
+
 # 7. Generate PROVIDER HUB PAGES (docs/providers/<provider>/index.html)
 foreach ($p in $ProviderNames) {
     $pSlug = Make-Slug $p
@@ -851,6 +931,14 @@ foreach ($m in $ModelsForPages) {
     $mBadges = ""
     if ($m.is_free) { $mBadges += '<span class="pill pill-free">FREE TIER</span> ' }
     if ($m.has_vision) { $mBadges += '<span class="pill pill-vision">MULTIMODAL VISION</span> ' }
+
+    $faq1Q = "How much does $($m.name) cost per 1M tokens?"
+    $faq1A = if ($m.is_free) { "$($m.name) is currently available on a free API tier (`$0.00 per 1M input and output tokens)." } else { "$($m.name) costs $(Format-PerM $m.prompt_per_m) per 1M input tokens and $(Format-PerM $m.completion_per_m) per 1M output tokens (blended rate: $(Format-PerM $m.blended_per_m) per 1M)." }
+    $faq2Q = "What is the context window of $($m.name)?"
+    $faq2A = "$($m.name) supports a maximum context window of $(Format-Context $m.context_length) tokens ($($m.context_length) tokens) with modality $($m.modality)."
+    $faq3Q = "How much does $($m.name) cost for 1,000 requests per day?"
+    $sampleMo = Format-Usd ((45.0 * $m.prompt_per_m) + (15.0 * $m.completion_per_m))
+    $faq3A = "At 1,000 requests/day averaging 1,500 input tokens and 500 output tokens each, $($m.name) costs approximately $sampleMo per month."
 
     $mBody = @"
 <section class="hero">
@@ -929,6 +1017,15 @@ foreach ($m in $ModelsForPages) {
 $(Get-SponsorBannerHtml)
 
 <section class="panel">
+  <div class="panel-header"><h2>Frequently Asked Questions</h2></div>
+  <div class="faq-list">
+    <details class="faq-item" open><summary>$(Html-Escape $faq1Q)</summary><p>$(Html-Escape $faq1A)</p></details>
+    <details class="faq-item"><summary>$(Html-Escape $faq2Q)</summary><p>$(Html-Escape $faq2A)</p></details>
+    <details class="faq-item"><summary>$(Html-Escape $faq3Q)</summary><p>$(Html-Escape $faq3A)</p></details>
+  </div>
+</section>
+
+<section class="panel">
   <div class="panel-header"><h2>Cheaper &amp; Alternative Models</h2></div>
   <div class="card-grid">$($altCards.ToString())</div>
 </section>
@@ -936,16 +1033,28 @@ $(Get-SponsorBannerHtml)
 
     $mJsonLd = (@{
         "@context" = "https://schema.org"
-        "@type" = "SoftwareApplication"
-        name = $m.name
-        applicationCategory = "DeveloperApplication"
-        description = $m.description
-        offers = @{
-            "@type" = "Offer"
-            price = $m.prompt_per_m
-            priceCurrency = "USD"
-        }
-    } | ConvertTo-Json -Depth 4 -Compress)
+        "@graph" = @(
+            @{
+                "@type" = "SoftwareApplication"
+                name = $m.name
+                applicationCategory = "DeveloperApplication"
+                description = $m.description
+                offers = @{
+                    "@type" = "Offer"
+                    price = $m.prompt_per_m
+                    priceCurrency = "USD"
+                }
+            },
+            @{
+                "@type" = "FAQPage"
+                mainEntity = @(
+                    @{ "@type" = "Question"; name = $faq1Q; acceptedAnswer = @{ "@type" = "Answer"; text = $faq1A } },
+                    @{ "@type" = "Question"; name = $faq2Q; acceptedAnswer = @{ "@type" = "Answer"; text = $faq2A } },
+                    @{ "@type" = "Question"; name = $faq3Q; acceptedAnswer = @{ "@type" = "Answer"; text = $faq3A } }
+                )
+            }
+        )
+    } | ConvertTo-Json -Depth 6 -Compress)
 
     $mOut = Join-Path (Join-Path (Join-Path $OutDir "models") $m.slug) "index.html"
     Write-Utf8 $mOut (Render-Page -Title "$($m.name) API Pricing & Cost Calculator - $($Config.siteName)" -Description "$($m.name) costs $(Format-PerM $m.prompt_per_m) per 1M input tokens and $(Format-PerM $m.completion_per_m) per 1M output tokens with a $(Format-Context $m.context_length) context window." -RelPath "models/$($m.slug)/" -RootPrefix "../../" -ActiveNav "" -BodyHtml $mBody -JsonLd $mJsonLd)
