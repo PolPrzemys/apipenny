@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:40:54Z",
+  "updated_at": "2026-12-18T19:10:04Z",
   "source": "OpenRouter Public API (Live)",
   "data": [
     {
@@ -2426,96 +2426,6 @@
         "/api/v1/messages",
         "/api/v1/responses"
       ]
-    },
-    {
-      "id": "~google/gemini-hydrogen-latest",
-      "canonical_slug": "~google/gemini-hydrogen-latest",
-      "alias_target": {
-        "slug": "google/gemini-helium",
-        "name": "Google: Gemini Helium"
-      },
-      "hugging_face_id": null,
-      "is_open_weight": false,
-      "name": "Google: Gemini Hydrogen Latest",
-      "created": 1796076157,
-      "description": "This model always redirects to the latest model in the Gemini Hydrogen family.",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "audio",
-          "file",
-          "image",
-          "text",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Router",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0.0000015",
-        "completion": "0.0000075",
-        "image": "0.0000015",
-        "audio": "0.0000015",
-        "input_audio_cache": "0.000000075",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000075",
-        "input_cache_read": "0.000000075"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "max_completion_tokens": 65536,
-        "is_moderated": false
-      },
-      "per_request_limits": null,
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_voices": null,
-      "knowledge_cutoff": null,
-      "expiration_date": null,
-      "links": {
-        "details": "/api/v1/models/~google/gemini-hydrogen-latest/endpoints"
-      },
-      "endpoints": [
-        "/api/v1/chat/completions",
-        "/api/v1/completions",
-        "/api/v1/messages",
-        "/api/v1/responses"
-      ],
-      "reasoning": {
-        "mandatory": true,
-        "supported_efforts": [
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal"
-        ],
-        "default_effort": "medium"
-      }
     },
     {
       "id": "~google/gemini-carbon-latest",
