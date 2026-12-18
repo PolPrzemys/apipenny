@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:28:06Z",
+  "updated_at": "2026-12-18T18:40:54Z",
   "source": "OpenRouter Public API (Live)",
   "data": [
     {
@@ -165,6 +165,89 @@
         "/api/v1/completions",
         "/api/v1/messages",
         "/api/v1/responses"
+      ],
+      "reasoning": {
+        "mandatory": true,
+        "supported_efforts": [
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
+        ],
+        "default_effort": "medium"
+      }
+    },
+    {
+      "id": "google/gemini-helium:batch",
+      "canonical_slug": "google/gemini-helium-20261218",
+      "hugging_face_id": null,
+      "is_open_weight": false,
+      "name": "Google: Gemini Helium (batch)",
+      "created": 1797612338,
+      "description": "Gemini Helium is Google’s successor to Gemini Hydrogen. It accepts text, images, audio, PDFs and video and generates text. It supports reasoning, function calling, JSON Schema outputs and Google Search.",
+      "context_length": 1048576,
+      "architecture": {
+        "modality": "text+image+file+audio+video->text",
+        "input_modalities": [
+          "audio",
+          "file",
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Gemini",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0.00000075",
+        "completion": "0.00000375",
+        "image": "0.00000075",
+        "audio": "0.00000075",
+        "input_audio_cache": "0.0000000375",
+        "web_search": "0.014",
+        "internal_reasoning": "0.00000375",
+        "input_cache_read": "0.0000000375"
+      },
+      "top_provider": {
+        "context_length": 1048576,
+        "max_completion_tokens": 65536,
+        "is_moderated": false
+      },
+      "per_request_limits": null,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "default_parameters": {
+        "temperature": null,
+        "top_p": null,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "supported_voices": null,
+      "knowledge_cutoff": null,
+      "expiration_date": null,
+      "links": {
+        "details": "/api/v1/models/google/gemini-helium-20261218/endpoints"
+      },
+      "endpoints": [
+        "/api/v1/batches"
       ],
       "reasoning": {
         "mandatory": true,
@@ -37528,9 +37611,9 @@
         "instruct_type": null
       },
       "pricing": {
-        "prompt": "0.000000051",
-        "completion": "0.000000075",
-        "input_cache_read": "0.000000046"
+        "prompt": "0.000000061",
+        "completion": "0.00000009",
+        "input_cache_read": "0.000000055"
       },
       "top_provider": {
         "context_length": 262144,
