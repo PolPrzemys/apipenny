@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:21:46Z",
+  "updated_at": "2026-12-18T18:28:06Z",
   "source": "OpenRouter Public API (Live)",
   "data": [
     {
@@ -53,6 +53,7 @@
         "reasoning_effort",
         "response_format",
         "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -138,6 +139,7 @@
         "reasoning_effort",
         "response_format",
         "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -2393,6 +2395,7 @@
         "reasoning_effort",
         "response_format",
         "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -32449,6 +32452,7 @@
         "reasoning_effort",
         "response_format",
         "seed",
+        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
