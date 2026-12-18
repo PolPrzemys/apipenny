@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-18",
+    "type": "price_drop",
+    "model_id": "qwen/qwen3.5-9b",
+    "model_name": "Qwen: Qwen3.5-9B",
+    "summary": "Price dropped 30% (blended $0.068 -> $0.048 / 1M)"
+  },
+  {
+    "date": "2026-12-18",
     "type": "new",
     "model_id": "google/gemini-helium:batch",
     "model_name": "Google: Gemini Helium (batch)",
