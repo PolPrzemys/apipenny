@@ -1,6 +1,13 @@
 [
   {
     "date": "2026-12-18",
+    "type": "price_drop",
+    "model_id": "qwen/qwen3.5-9b",
+    "model_name": "Qwen: Qwen3.5-9B",
+    "summary": "Price dropped 28% (blended $0.091 -> $0.065 / 1M)"
+  },
+  {
+    "date": "2026-12-18",
     "type": "new",
     "model_id": "mistralai/mistral-5-flash",
     "model_name": "Mistral: Mistral 5 Flash",
