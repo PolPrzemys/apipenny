@@ -2,6 +2,111 @@
   {
     "date": "2026-12-18",
     "type": "new",
+    "model_id": "mistralai/mistral-5-flash",
+    "model_name": "Mistral: Mistral 5 Flash",
+    "summary": "Added to index ($0.084 / $0.24 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "mistralai/mistral-5-nano",
+    "model_name": "Mistral: Mistral 5 Nano",
+    "summary": "Added to index ($0.042 / $0.12 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "google/lyria-4",
+    "model_name": "Google: Lyria 4",
+    "summary": "Added to index (FREE / FREE per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "juice/juice-1",
+    "model_name": "MagicPath: Juice 1",
+    "summary": "Added to index ($3.20 / $17.60 per 1M tokens, 32K context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "scaledown/toolcall-fast:free",
+    "model_name": "ScaleDown: Toolcall Fast (free)",
+    "summary": "Added to index (FREE / FREE per 1M tokens, 100K context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Added to index ($0.034 / $0.50 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "summary": "Added to index ($0.050 / $0.15 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "summary": "Added to index ($0.60 / $1.45 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "openai/gpt-6.3-astra",
+    "model_name": "OpenAI: GPT-6.3 Astra",
+    "summary": "Added to index ($8.00 / $40.00 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "openai/gpt-6.3-astra:batch",
+    "model_name": "OpenAI: GPT-6.3 Astra (batch)",
+    "summary": "Added to index ($4.00 / $20.00 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "google/gemini-nano-banana-3",
+    "model_name": "Google: Nano Banana 3",
+    "summary": "Added to index ($1.50 / $7.50 per 1M tokens, 131K context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "meta/muse-ember-1.1",
+    "model_name": "Meta: Muse Ember 1.1",
+    "summary": "Added to index ($0.070 / $0.35 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "model_name": "Qwen: Qwen4 35B A3B",
+    "summary": "Added to index ($0.060 / $0.36 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "qwen/qwen4-35b-a3b:tee",
+    "model_name": "Qwen: Qwen4 35B A3B (TEE)",
+    "summary": "Added to index ($0.036 / $0.22 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
+    "model_id": "minimax/minimax-m4",
+    "model_name": "MiniMax: MiniMax M4",
+    "summary": "Added to index ($0.80 / $3.10 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-18",
+    "type": "new",
     "model_id": "anthropic/claude-sonnet-4",
     "model_name": "Anthropic: Claude Sonnet 4",
     "summary": "Added to pricing index ($3.00 / $15.00 per 1M tokens, 200K context)"
