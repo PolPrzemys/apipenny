@@ -2,7 +2,7 @@
   "siteName": "TokenPulse",
   "tagline": "Live AI & LLM API Pricing, Token Cost Calculator & Free Model Tracker",
   "description": "Compare real-time API pricing per 1M tokens across OpenAI, Anthropic, Google Gemini, DeepSeek, Meta Llama, Mistral, and free LLM models. Auto-updated every 12 hours.",
-  "baseUrl": "https://YOUR_GITHUB_USERNAME.github.io/tokenpulse",
+  "baseUrl": "https://polprzemys.github.io/tokenpulse",
   "apiEndpoint": "https://openrouter.ai/api/v1/models",
   "maxModelPages": 180,
   "maxComparePairs": 24,
