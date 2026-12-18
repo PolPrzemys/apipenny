@@ -1,0 +1,43 @@
+{
+  "siteName": "TokenPulse",
+  "tagline": "Live AI & LLM API Pricing, Token Cost Calculator & Free Model Tracker",
+  "description": "Compare real-time API pricing per 1M tokens across OpenAI, Anthropic, Google Gemini, DeepSeek, Meta Llama, Mistral, and free LLM models. Auto-updated every 12 hours.",
+  "baseUrl": "https://YOUR_GITHUB_USERNAME.github.io/tokenpulse",
+  "apiEndpoint": "https://openrouter.ai/api/v1/models",
+  "maxModelPages": 180,
+  "maxComparePairs": 24,
+  "monetization": {
+    "adsensePublisherId": "",
+    "adsenseSlotTop": "",
+    "adsenseSlotMid": "",
+    "ethicalAdsPublisher": "",
+    "sponsorBanner": {
+      "enabled": true,
+      "badge": "Recommended",
+      "headline": "Deploy AI Apps & Self-Host Open-Source LLMs on Fast Cloud GPUs",
+      "description": "Compare serverless APIs with dedicated GPU instances when your monthly token spend grows.",
+      "ctaText": "Explore GPU Hosting",
+      "ctaUrl": "https://www.runpod.io/?ref=YOUR_AFFILIATE_ID"
+    },
+    "affiliateLinks": [
+      {
+        "name": "OpenRouter",
+        "tagline": "One unified API for 200+ models including free tiers",
+        "cta": "Get API Key",
+        "url": "https://openrouter.ai/"
+      },
+      {
+        "name": "RunPod",
+        "tagline": "On-demand cloud GPUs for hosting DeepSeek, Llama & Qwen",
+        "cta": "Launch GPU",
+        "url": "https://www.runpod.io/"
+      },
+      {
+        "name": "DigitalOcean",
+        "tagline": "Simple cloud hosting & managed GPUs for AI apps",
+        "cta": "Claim Free Credit",
+        "url": "https://www.digitalocean.com/"
+      }
+    ]
+  }
+}

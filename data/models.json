@@ -1,0 +1,294 @@
+{
+  "updated_at": "2026-12-18T11:00:00Z",
+  "source": "seed-snapshot (auto-replaced by live OpenRouter API on first online sync)",
+  "data": [
+    {
+      "id": "openai/gpt-4o",
+      "name": "OpenAI: GPT-4o",
+      "description": "Flagship multimodal model from OpenAI balancing high reasoning accuracy, vision input, and fast latency.",
+      "context_length": 128000,
+      "created": 1731542400,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.0000025", "completion": "0.00001" }
+    },
+    {
+      "id": "openai/gpt-4o-mini",
+      "name": "OpenAI: GPT-4o-mini",
+      "description": "Fast, cost-efficient small multimodal model built for high-volume chat, extraction, and classification workloads.",
+      "context_length": 128000,
+      "created": 1721260800,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.00000015", "completion": "0.0000006" }
+    },
+    {
+      "id": "openai/gpt-4.1",
+      "name": "OpenAI: GPT-4.1",
+      "description": "Coding and instruction-following specialist with 1M token context window and strong tool use.",
+      "context_length": 1047576,
+      "created": 1744588800,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.000002", "completion": "0.000008" }
+    },
+    {
+      "id": "openai/gpt-4.1-mini",
+      "name": "OpenAI: GPT-4.1 Mini",
+      "description": "Balanced low-cost model with 1M context window designed to outperform GPT-4o-mini on coding and reasoning.",
+      "context_length": 1047576,
+      "created": 1744588800,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.0000004", "completion": "0.0000016" }
+    },
+    {
+      "id": "openai/gpt-4.1-nano",
+      "name": "OpenAI: GPT-4.1 Nano",
+      "description": "Ultra-low-latency, lowest-cost OpenAI model for autocomplete, routing, and bulk classification.",
+      "context_length": 1047576,
+      "created": 1744588800,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.0000001", "completion": "0.0000004" }
+    },
+    {
+      "id": "openai/o3-mini",
+      "name": "OpenAI: o3-mini",
+      "description": "Compact STEM and coding reasoning model offering strong chain-of-thought performance at lower cost.",
+      "context_length": 200000,
+      "created": 1738281600,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.0000011", "completion": "0.0000044" }
+    },
+    {
+      "id": "openai/o4-mini",
+      "name": "OpenAI: o4-mini",
+      "description": "Fast multimodal reasoning model optimized for math, coding, and visual problem solving.",
+      "context_length": 200000,
+      "created": 1744761600,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.0000011", "completion": "0.0000044" }
+    },
+    {
+      "id": "anthropic/claude-3.7-sonnet",
+      "name": "Anthropic: Claude 3.7 Sonnet",
+      "description": "Hybrid reasoning flagship excelling at software engineering, agentic workflows, and nuanced writing.",
+      "context_length": 200000,
+      "created": 1740355200,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.000003", "completion": "0.000015" }
+    },
+    {
+      "id": "anthropic/claude-sonnet-4",
+      "name": "Anthropic: Claude Sonnet 4",
+      "description": "Next-generation balanced Claude model delivering top-tier coding precision and reliable instruction following.",
+      "context_length": 200000,
+      "created": 1747872000,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.000003", "completion": "0.000015" }
+    },
+    {
+      "id": "anthropic/claude-opus-4",
+      "name": "Anthropic: Claude Opus 4",
+      "description": "Anthropic's highest-capability model built for complex multi-step coding, deep research, and long-horizon agents.",
+      "context_length": 200000,
+      "created": 1747872000,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.000015", "completion": "0.000075" }
+    },
+    {
+      "id": "anthropic/claude-3.5-haiku",
+      "name": "Anthropic: Claude 3.5 Haiku",
+      "description": "Fast, economical Claude model tailored for real-time customer support, code completions, and lightweight agents.",
+      "context_length": 200000,
+      "created": 1730678400,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.0000008", "completion": "0.000004" }
+    },
+    {
+      "id": "google/gemini-2.5-pro",
+      "name": "Google: Gemini 2.5 Pro",
+      "description": "Google's flagship multimodal reasoning model with a massive 1M context window for codebases, video, and documents.",
+      "context_length": 1048576,
+      "created": 1742860800,
+      "architecture": { "modality": "text+image+audio->text" },
+      "pricing": { "prompt": "0.00000125", "completion": "0.00001" }
+    },
+    {
+      "id": "google/gemini-2.5-flash",
+      "name": "Google: Gemini 2.5 Flash",
+      "description": "High-speed thinking multimodal model delivering strong reasoning per dollar with 1M context length.",
+      "context_length": 1048576,
+      "created": 1744848000,
+      "architecture": { "modality": "text+image+audio->text" },
+      "pricing": { "prompt": "0.00000015", "completion": "0.0000006" }
+    },
+    {
+      "id": "google/gemini-2.0-flash-001",
+      "name": "Google: Gemini 2.0 Flash",
+      "description": "Low-latency workhorse model for high-throughput extraction, multimodal analysis, and real-time apps.",
+      "context_length": 1048576,
+      "created": 1738713600,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.0000001", "completion": "0.0000004" }
+    },
+    {
+      "id": "google/gemini-2.0-flash-exp:free",
+      "name": "Google: Gemini 2.0 Flash Experimental (Free)",
+      "description": "Free-tier multimodal Gemini endpoint ideal for prototyping, personal automation, and side projects.",
+      "context_length": 1048576,
+      "created": 1733875200,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "deepseek/deepseek-r1",
+      "name": "DeepSeek: R1",
+      "description": "Open-weights reasoning model matching frontier STEM and coding performance at a fraction of proprietary prices.",
+      "context_length": 163840,
+      "created": 1737331200,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.00000055", "completion": "0.00000219" }
+    },
+    {
+      "id": "deepseek/deepseek-r1:free",
+      "name": "DeepSeek: R1 (Free)",
+      "description": "Zero-cost hosted access to DeepSeek R1 reasoning for testing, indie projects, and low-volume pipelines.",
+      "context_length": 163840,
+      "created": 1737590400,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3-0324",
+      "name": "DeepSeek: V3 0324",
+      "description": "685B MoE open-weights general and coding model offering industry-leading price-to-performance.",
+      "context_length": 163840,
+      "created": 1742774400,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.00000027", "completion": "0.0000011" }
+    },
+    {
+      "id": "deepseek/deepseek-chat-v3-0324:free",
+      "name": "DeepSeek: V3 0324 (Free)",
+      "description": "Free hosted endpoint for DeepSeek V3 0324 with strong coding and long-context comprehension.",
+      "context_length": 163840,
+      "created": 1742860800,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "meta-llama/llama-4-maverick",
+      "name": "Meta: Llama 4 Maverick",
+      "description": "Open-weights Mixture-of-Experts multimodal model built for general assistant, creative, and coding tasks.",
+      "context_length": 1048576,
+      "created": 1743811200,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0.00000018", "completion": "0.0000006" }
+    },
+    {
+      "id": "meta-llama/llama-4-scout:free",
+      "name": "Meta: Llama 4 Scout (Free)",
+      "description": "Free-tier Llama 4 Scout endpoint with ultra-long context support for summarization and RAG testing.",
+      "context_length": 512000,
+      "created": 1743811200,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "meta-llama/llama-3.3-70b-instruct",
+      "name": "Meta: Llama 3.3 70B Instruct",
+      "description": "Widely deployed 70B open-weights model prized for reliable instruction following and very low API cost.",
+      "context_length": 131072,
+      "created": 1733443200,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.00000012", "completion": "0.0000003" }
+    },
+    {
+      "id": "meta-llama/llama-3.3-70b-instruct:free",
+      "name": "Meta: Llama 3.3 70B Instruct (Free)",
+      "description": "Free-tier hosted Llama 3.3 70B model suitable for chatbots, summarization, and automated workflows.",
+      "context_length": 131072,
+      "created": 1733529600,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "mistralai/mistral-large-2411",
+      "name": "Mistral: Mistral Large 2411",
+      "description": "Mistral's flagship dense model with strong multilingual proficiency, function calling, and code generation.",
+      "context_length": 131072,
+      "created": 1731888000,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.000002", "completion": "0.000006" }
+    },
+    {
+      "id": "mistralai/mistral-small-3.1-24b-instruct:free",
+      "name": "Mistral: Mistral Small 3.1 24B (Free)",
+      "description": "Free-tier 24B multimodal model with low latency and strong European language support.",
+      "context_length": 128000,
+      "created": 1742169600,
+      "architecture": { "modality": "text+image->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "mistralai/codestral-2501",
+      "name": "Mistral: Codestral 2501",
+      "description": "Dedicated code generation and fill-in-the-middle model optimized for IDE autocomplete and refactoring.",
+      "context_length": 256000,
+      "created": 1736726400,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.0000003", "completion": "0.0000009" }
+    },
+    {
+      "id": "x-ai/grok-3-beta",
+      "name": "xAI: Grok 3 Beta",
+      "description": "xAI's flagship model designed for enterprise reasoning, coding, and real-time analytical tasks.",
+      "context_length": 131072,
+      "created": 1744156800,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.000003", "completion": "0.000015" }
+    },
+    {
+      "id": "x-ai/grok-3-mini-beta",
+      "name": "xAI: Grok 3 Mini Beta",
+      "description": "Fast, budget-friendly reasoning model from xAI with transparent thinking traces.",
+      "context_length": 131072,
+      "created": 1744156800,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.0000003", "completion": "0.0000005" }
+    },
+    {
+      "id": "qwen/qwen3-235b-a22b",
+      "name": "Qwen: Qwen3 235B A22B",
+      "description": "Large Mixture-of-Experts open-weights model with hybrid thinking mode and strong multilingual coding.",
+      "context_length": 131072,
+      "created": 1745884800,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.0000002", "completion": "0.0000006" }
+    },
+    {
+      "id": "qwen/qwen3-32b:free",
+      "name": "Qwen: Qwen3 32B (Free)",
+      "description": "Free-tier dense 32B reasoning and coding model with toggleable thinking support.",
+      "context_length": 131072,
+      "created": 1745884800,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0", "completion": "0" }
+    },
+    {
+      "id": "qwen/qwen-2.5-coder-32b-instruct",
+      "name": "Qwen: Qwen 2.5 Coder 32B",
+      "description": "Specialized open-weights coding model delivering exceptional benchmark results at ultra-low token rates.",
+      "context_length": 32768,
+      "created": 1731369600,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.00000007", "completion": "0.00000016" }
+    },
+    {
+      "id": "cohere/command-a",
+      "name": "Cohere: Command A",
+      "description": "Enterprise RAG, tool-use, and multilingual business workflow model with 256K context length.",
+      "context_length": 256000,
+      "created": 1741824000,
+      "architecture": { "modality": "text->text" },
+      "pricing": { "prompt": "0.0000025", "completion": "0.00001" }
+    }
+  ]
+}
