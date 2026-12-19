@@ -1,5 +1,96 @@
 [
   {
+    "date": "2026-12-19",
+    "type": "new",
+    "model_id": "prime-intellect/intellect-4",
+    "model_name": "Prime Intellect: INTELLECT-4",
+    "summary": "Added to index ($0.10 / $0.40 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "new",
+    "model_id": "prime-intellect/intellect-4:free",
+    "model_name": "Prime Intellect: INTELLECT-4 (free)",
+    "summary": "Added to index (FREE / FREE per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "model_name": "Qwen: Qwen4 35B A3B",
+    "summary": "Price dropped 61% (blended $0.14 -> $0.053 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "qwen/qwen4-35b-a3b:tee",
+    "model_name": "Qwen: Qwen4 35B A3B (TEE)",
+    "summary": "Price dropped 20% (blended $0.082 -> $0.066 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "new",
+    "model_id": "amazon/ergo-1.0:batch",
+    "model_name": "Amazon Ergo (batch)",
+    "summary": "Added to index ($0.50 / $1.50 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "new",
+    "model_id": "moonshotai/kimi-k3:tee",
+    "model_name": "MoonshotAI: Kimi K3 (TEE)",
+    "summary": "Added to index ($1.85 / $9.50 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "new",
+    "model_id": "~moonshotai/kimi-latest:tee",
+    "model_name": "MoonshotAI: Kimi Latest (TEE)",
+    "summary": "Added to index ($1.85 / $9.50 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "Z.ai: GLM 5.1",
+    "summary": "Price dropped 33% (blended $2.15 -> $1.44 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-26b-a4b-it:tee",
+    "model_name": "Google: Gemma 4 26B A4B  (TEE)",
+    "summary": "Price dropped 20% (blended $0.067 -> $0.053 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-31b-it:tee",
+    "model_name": "Google: Gemma 4 31B (TEE)",
+    "summary": "Price dropped 20% (blended $0.18 -> $0.15 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5",
+    "model_name": "Z.ai: GLM 5",
+    "summary": "Price dropped 40% (blended $1.55 -> $0.93 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-4.7",
+    "model_name": "Z.ai: GLM 4.7",
+    "summary": "Price dropped 26% (blended $1.00 -> $0.74 / 1M)"
+  },
+  {
+    "date": "2026-12-19",
+    "type": "price_drop",
+    "model_id": "openai/gpt-oss-120b",
+    "model_name": "OpenAI: gpt-oss-120b",
+    "summary": "Price dropped 55% (blended $0.16 -> $0.070 / 1M)"
+  },
+  {
     "date": "2026-12-18",
     "type": "price_drop",
     "model_id": "qwen/qwen3.5-9b",
@@ -187,12 +278,5 @@
     "model_id": "google/gemini-2.5-flash",
     "model_name": "Google: Gemini 2.5 Flash",
     "summary": "Added to pricing index ($0.15 / $0.60 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "new",
-    "model_id": "deepseek/deepseek-r1:free",
-    "model_name": "DeepSeek: R1 (Free)",
-    "summary": "Tracked in Free LLM API directory ($0.00 / 1M tokens)"
   }
 ]
