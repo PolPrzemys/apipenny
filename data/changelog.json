@@ -1,5 +1,40 @@
 [
   {
+    "date": "2026-12-21",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Price dropped 36% (blended $0.18 -> $0.11 / 1M)"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "new",
+    "model_id": "thinkingmachines/inkling-2-small:tee",
+    "model_name": "Thinking Machines: Inkling 2 Small (TEE)",
+    "summary": "Added to index ($0.30 / $1.00 per 1M tokens, 524K context)"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "summary": "Price dropped 36% (blended $0.18 -> $0.11 / 1M)"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "price_drop",
+    "model_id": "qwen/qwen3.8-27b:tee",
+    "model_name": "Qwen: Qwen3.8 27B (TEE)",
+    "summary": "Price dropped 23% (blended $0.45 -> $0.34 / 1M)"
+  },
+  {
+    "date": "2026-12-21",
+    "type": "price_drop",
+    "model_id": "google/gemma-3-27b-it",
+    "model_name": "Google: Gemma 3 27B",
+    "summary": "Price dropped 42% (blended $0.17 -> $0.10 / 1M)"
+  },
+  {
     "date": "2026-12-20",
     "type": "price_drop",
     "model_id": "minimax/minimax-m3.1-flash",
@@ -243,40 +278,5 @@
     "model_id": "mistralai/mistral-5-flash",
     "model_name": "Mistral: Mistral 5 Flash",
     "summary": "Added to index ($0.084 / $0.24 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "new",
-    "model_id": "mistralai/mistral-5-nano",
-    "model_name": "Mistral: Mistral 5 Nano",
-    "summary": "Added to index ($0.042 / $0.12 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "new",
-    "model_id": "google/lyria-4",
-    "model_name": "Google: Lyria 4",
-    "summary": "Added to index (FREE / FREE per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "new",
-    "model_id": "juice/juice-1",
-    "model_name": "MagicPath: Juice 1",
-    "summary": "Added to index ($3.20 / $17.60 per 1M tokens, 32K context)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "new",
-    "model_id": "scaledown/toolcall-fast:free",
-    "model_name": "ScaleDown: Toolcall Fast (free)",
-    "summary": "Added to index (FREE / FREE per 1M tokens, 100K context)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "new",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "summary": "Added to index ($0.034 / $0.50 per 1M tokens, 1M context)"
   }
 ]
