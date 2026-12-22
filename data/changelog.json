@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-22",
+    "type": "new",
+    "model_id": "openai/gpt-6.2-cyber",
+    "model_name": "OpenAI: GPT-6.2 Cyber",
+    "summary": "Added to index ($40.00 / $200.00 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Price dropped 20% (blended $0.18 -> $0.14 / 1M)"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "summary": "Price dropped 14% (blended $0.083 -> $0.071 / 1M)"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "price_drop",
+    "model_id": "amazon/ergo-1.0:batch",
+    "model_name": "Amazon Ergo (batch)",
+    "summary": "Price dropped 18% (blended $0.75 -> $0.61 / 1M)"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "summary": "Price dropped 20% (blended $0.18 -> $0.14 / 1M)"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "price_drop",
+    "model_id": "google/gemma-3-4b-it",
+    "model_name": "Google: Gemma 3 4B",
+    "summary": "Price dropped 32% (blended $0.063 -> $0.043 / 1M)"
+  },
+  {
     "date": "2026-12-21",
     "type": "new",
     "model_id": "anthropic/claude-opus-5.6",
@@ -236,47 +278,5 @@
     "model_id": "z-ai/glm-5.1",
     "model_name": "Z.ai: GLM 5.1",
     "summary": "Price dropped 33% (blended $2.15 -> $1.44 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "google/gemma-4-26b-a4b-it:tee",
-    "model_name": "Google: Gemma 4 26B A4B  (TEE)",
-    "summary": "Price dropped 20% (blended $0.067 -> $0.053 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "google/gemma-4-31b-it:tee",
-    "model_name": "Google: Gemma 4 31B (TEE)",
-    "summary": "Price dropped 20% (blended $0.18 -> $0.15 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "z-ai/glm-5",
-    "model_name": "Z.ai: GLM 5",
-    "summary": "Price dropped 40% (blended $1.55 -> $0.93 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "z-ai/glm-4.7",
-    "model_name": "Z.ai: GLM 4.7",
-    "summary": "Price dropped 26% (blended $1.00 -> $0.74 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "openai/gpt-oss-120b",
-    "model_name": "OpenAI: gpt-oss-120b",
-    "summary": "Price dropped 55% (blended $0.16 -> $0.070 / 1M)"
-  },
-  {
-    "date": "2026-12-18",
-    "type": "price_drop",
-    "model_id": "qwen/qwen3.5-9b",
-    "model_name": "Qwen: Qwen3.5-9B",
-    "summary": "Price dropped 30% (blended $0.068 -> $0.048 / 1M)"
   }
 ]
