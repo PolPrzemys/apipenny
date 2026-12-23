@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Price dropped 82% (blended $0.26 -> $0.047 / 1M)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "summary": "Price dropped 17% (blended $0.071 -> $0.058 / 1M)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "new",
+    "model_id": "google/gemini-nano-banana-3:batch",
+    "model_name": "Google: Nano Banana 3 (batch)",
+    "summary": "Added to index ($0.75 / $3.75 per 1M tokens, 131K context)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "summary": "Price dropped 82% (blended $0.26 -> $0.047 / 1M)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "~z-ai/glm-flash-latest",
+    "model_name": "Z.ai: GLM Flash Latest",
+    "summary": "Price dropped 49% (blended $0.23 -> $0.12 / 1M)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5.3-flash",
+    "model_name": "Z.ai: GLM 5.3 Flash",
+    "summary": "Price dropped 49% (blended $0.23 -> $0.12 / 1M)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "Z.ai: GLM 5.1",
+    "summary": "Price dropped 23% (blended $1.94 -> $1.48 / 1M)"
+  },
+  {
+    "date": "2026-12-23",
+    "type": "price_drop",
+    "model_id": "google/gemma-3-27b-it",
+    "model_name": "Google: Gemma 3 27B",
+    "summary": "Price dropped 42% (blended $0.17 -> $0.10 / 1M)"
+  },
+  {
     "date": "2026-12-22",
     "type": "new",
     "model_id": "anthropic/claude-opus-5.6:batch",
@@ -222,61 +278,5 @@
     "model_id": "moonshotai/kimi-k2.5",
     "model_name": "MoonshotAI: Kimi K2.5",
     "summary": "Price dropped 17% (blended $1.20 -> $1.00 / 1M)"
-  },
-  {
-    "date": "2026-12-20",
-    "type": "price_drop",
-    "model_id": "google/gemma-3-4b-it",
-    "model_name": "Google: Gemma 3 4B",
-    "summary": "Price dropped 32% (blended $0.063 -> $0.043 / 1M)"
-  },
-  {
-    "date": "2026-12-20",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "summary": "Price dropped 33% (blended $0.26 -> $0.18 / 1M)"
-  },
-  {
-    "date": "2026-12-20",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1017",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-    "summary": "Price dropped 16% (blended $0.18 -> $0.15 / 1M)"
-  },
-  {
-    "date": "2026-12-20",
-    "type": "price_drop",
-    "model_id": "~deepseek/deepseek-flash-latest",
-    "model_name": "DeepSeek: DeepSeek Flash Latest",
-    "summary": "Price dropped 33% (blended $0.26 -> $0.18 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "new",
-    "model_id": "meta/muse-glimmer-1.5",
-    "model_name": "Meta: Muse Glimmer 1.5",
-    "summary": "Added to index ($0.30 / $1.20 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "new",
-    "model_id": "qwen/qwen4-35b-a3b:batch",
-    "model_name": "Qwen: Qwen4 35B A3B (batch)",
-    "summary": "Added to index ($0.030 / $0.18 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
-  },
-  {
-    "date": "2026-12-19",
-    "type": "price_drop",
-    "model_id": "google/gemma-3-27b-it",
-    "model_name": "Google: Gemma 3 27B",
-    "summary": "Price dropped 42% (blended $0.17 -> $0.10 / 1M)"
   }
 ]
