@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-24",
+    "type": "new",
+    "model_id": "tencent/hy4.1-flash",
+    "model_name": "Tencent: Hy4.1 flash",
+    "summary": "Added to index ($0.035 / $0.14 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:tee",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (TEE)",
+    "summary": "Price dropped 43% (blended $0.76 -> $0.43 / 1M)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "thinkingmachines/inkling-2-mini",
+    "model_name": "Thinking Machines: Inkling 2 Mini",
+    "summary": "Price dropped 59% (blended $0.11 -> $0.043 / 1M)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "tencent/hy4-flash",
+    "model_name": "Tencent: Hy4 flash",
+    "summary": "Price dropped 50% (blended $0.12 -> $0.061 / 1M)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017:tee",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+    "summary": "Price dropped 18% (blended $0.53 -> $0.43 / 1M)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest:tee",
+    "model_name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+    "summary": "Price dropped 43% (blended $0.76 -> $0.43 / 1M)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "Z.ai: GLM 5.1",
+    "summary": "Price dropped 23% (blended $1.94 -> $1.48 / 1M)"
+  },
+  {
+    "date": "2026-12-24",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "summary": "Price dropped 15% (blended $0.11 -> $0.096 / 1M)"
+  },
+  {
     "date": "2026-12-23",
     "type": "new",
     "model_id": "scaledown/toolcall-fast",
@@ -222,61 +278,5 @@
     "model_id": "subquadratic/subq-savant-1.5",
     "model_name": "Subquadratic: SubQ Savant 1.5",
     "summary": "Added to index ($0.050 / $0.25 per 1M tokens, 4.2M context)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "new",
-    "model_id": "~moonshotai/kimi-pro-latest:tee",
-    "model_name": "MoonshotAI: Kimi Pro Latest (TEE)",
-    "summary": "Added to index ($4.00 / $20.00 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "new",
-    "model_id": "moonshotai/kimi-k3.1-pro:tee",
-    "model_name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-    "summary": "Added to index ($4.00 / $20.00 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "new",
-    "model_id": "~z-ai/glm-latest:tee",
-    "model_name": "Z.ai: GLM Latest (TEE)",
-    "summary": "Added to index ($1.80 / $5.75 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "new",
-    "model_id": "z-ai/glm-5.3:tee",
-    "model_name": "Z.ai: GLM 5.3 (TEE)",
-    "summary": "Added to index ($1.80 / $5.75 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "price_drop",
-    "model_id": "qwen/qwen3.5-9b",
-    "model_name": "Qwen: Qwen3.5-9B",
-    "summary": "Price dropped 14% (blended $0.095 -> $0.082 / 1M)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "price_drop",
-    "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-    "model_name": "Venice: Uncensored",
-    "summary": "Price dropped 50% (blended $0.38 -> $0.19 / 1M)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "summary": "Price dropped 36% (blended $0.18 -> $0.11 / 1M)"
   }
 ]
