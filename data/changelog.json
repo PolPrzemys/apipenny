@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "summary": "Price dropped 15% (blended $0.11 -> $0.096 / 1M)"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-31b-it",
+    "model_name": "Google: Gemma 4 31B",
+    "summary": "Price dropped 68% (blended $0.25 -> $0.081 / 1M)"
+  },
+  {
     "date": "2026-12-24",
     "type": "price_drop",
     "model_id": "minimax/minimax-m3.1-flash",
@@ -264,19 +278,5 @@
     "model_id": "~deepseek/deepseek-flash-latest",
     "model_name": "DeepSeek: DeepSeek Flash Latest",
     "summary": "Price dropped 20% (blended $0.18 -> $0.14 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "google/gemma-3-4b-it",
-    "model_name": "Google: Gemma 3 4B",
-    "summary": "Price dropped 32% (blended $0.063 -> $0.043 / 1M)"
-  },
-  {
-    "date": "2026-12-21",
-    "type": "new",
-    "model_id": "anthropic/claude-opus-5.6",
-    "model_name": "Anthropic: Claude Opus 5.6",
-    "summary": "Added to index ($4.00 / $20.00 per 1M tokens, 1M context)"
   }
 ]
