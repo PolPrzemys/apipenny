@@ -1,6 +1,48 @@
 [
   {
     "date": "2026-12-25",
+    "type": "new",
+    "model_id": "moonshotai/kimi-k3.2-flash",
+    "model_name": "MoonshotAI: Kimi K3.2 Flash",
+    "summary": "Added to index ($0.30 / $1.20 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Price dropped 36% (blended $0.062 -> $0.040 / 1M)"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1017",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+    "summary": "Price dropped 29% (blended $0.15 -> $0.11 / 1M)"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "summary": "Price dropped 36% (blended $0.062 -> $0.040 / 1M)"
+  },
+  {
+    "date": "2026-12-25",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+    "summary": "Price dropped 60% (blended $0.25 -> $0.098 / 1M)"
+  },
+  {
+    "date": "2026-12-25",
     "type": "price_drop",
     "model_id": "google/gemma-4-26b-a4b-it",
     "model_name": "Google: Gemma 4 26B A4B ",
@@ -236,47 +278,5 @@
     "model_id": "deepseek/deepseek-v4-pro-0813",
     "model_name": "DeepSeek: DeepSeek V4 Pro 0813",
     "summary": "Price dropped 50% (blended $1.98 -> $0.99 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "google/gemma-4-26b-a4b-it",
-    "model_name": "Google: Gemma 4 26B A4B ",
-    "summary": "Price dropped 15% (blended $0.11 -> $0.096 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "new",
-    "model_id": "openai/gpt-6.2-cyber",
-    "model_name": "OpenAI: GPT-6.2 Cyber",
-    "summary": "Added to index ($40.00 / $200.00 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "summary": "Price dropped 20% (blended $0.18 -> $0.14 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "summary": "Price dropped 14% (blended $0.083 -> $0.071 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "amazon/ergo-1.0:batch",
-    "model_name": "Amazon Ergo (batch)",
-    "summary": "Price dropped 18% (blended $0.75 -> $0.61 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "~deepseek/deepseek-flash-latest",
-    "model_name": "DeepSeek: DeepSeek Flash Latest",
-    "summary": "Price dropped 20% (blended $0.18 -> $0.14 / 1M)"
   }
 ]
