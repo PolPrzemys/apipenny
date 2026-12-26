@@ -1,6 +1,48 @@
 [
   {
     "date": "2026-12-26",
+    "type": "price_drop",
+    "model_id": "~moonshotai/kimi-pro-latest:tee",
+    "model_name": "MoonshotAI: Kimi Pro Latest (TEE)",
+    "summary": "Price dropped 50% (blended $8.00 -> $4.00 / 1M)"
+  },
+  {
+    "date": "2026-12-26",
+    "type": "price_drop",
+    "model_id": "moonshotai/kimi-k3.1-pro:tee",
+    "model_name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+    "summary": "Price dropped 50% (blended $8.00 -> $4.00 / 1M)"
+  },
+  {
+    "date": "2026-12-26",
+    "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2026-12-26",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+    "summary": "Price dropped 60% (blended $0.25 -> $0.098 / 1M)"
+  },
+  {
+    "date": "2026-12-26",
+    "type": "new",
+    "model_id": "qwen/qwen3-coder-next:tee",
+    "model_name": "Qwen: Qwen3 Coder Next (TEE)",
+    "summary": "Added to index ($0.11 / $0.80 per 1M tokens, 262K context)"
+  },
+  {
+    "date": "2026-12-26",
+    "type": "new",
+    "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+    "model_name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+    "summary": "Added to index ($0.10 / $0.32 per 1M tokens, 262K context)"
+  },
+  {
+    "date": "2026-12-26",
     "type": "new",
     "model_id": "tencent/hy4.1-flash:tee",
     "model_name": "Tencent: Hy4.1 flash (TEE)",
@@ -236,47 +278,5 @@
     "model_id": "z-ai/glm-5.1",
     "model_name": "Z.ai: GLM 5.1",
     "summary": "Price dropped 23% (blended $1.94 -> $1.48 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "google/gemma-3-27b-it",
-    "model_name": "Google: Gemma 3 27B",
-    "summary": "Price dropped 42% (blended $0.17 -> $0.10 / 1M)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "new",
-    "model_id": "anthropic/claude-opus-5.6:batch",
-    "model_name": "Anthropic: Claude Opus 5.6 (batch)",
-    "summary": "Added to index ($2.00 / $10.00 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "new",
-    "model_id": "anthropic/claude-sonnet-5.6:batch",
-    "model_name": "Anthropic: Claude Sonnet 5.6 (batch)",
-    "summary": "Added to index ($1.00 / $5.00 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "new",
-    "model_id": "scaledown/toolcall-fast",
-    "model_name": "ScaleDown: Toolcall Fast",
-    "summary": "Added to index ($0.040 / FREE per 1M tokens, 100K context)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "new",
-    "model_id": "particle-ai/particle-1:free",
-    "model_name": "Particle AI: Particle-1 (free)",
-    "summary": "Added to index (FREE / FREE per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-22",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
   }
 ]
