@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-27",
+    "type": "new",
+    "model_id": "meta/muse-glimmer-1.5:tee",
+    "model_name": "Meta: Muse Glimmer 1.5 (TEE)",
+    "summary": "Added to index ($0.30 / $1.20 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "summary": "Price dropped 11% (blended $0.057 -> $0.051 / 1M)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "new",
+    "model_id": "deepseek/deepseek-v3.2:tee",
+    "model_name": "DeepSeek: DeepSeek V3.2 (TEE)",
+    "summary": "Added to index ($1.42 / $4.70 per 1M tokens, 164K context)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "new",
+    "model_id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+    "model_name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+    "summary": "Added to index ($0.17 / $0.65 per 1M tokens, 262K context)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "new",
+    "model_id": "openai/gpt-oss-120b:tee",
+    "model_name": "OpenAI: gpt-oss-120b (TEE)",
+    "summary": "Added to index ($0.12 / $0.50 per 1M tokens, 131K context)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "new",
+    "model_id": "mistralai/mistral-nemo:tee",
+    "model_name": "Mistral: Mistral Nemo (TEE)",
+    "summary": "Added to index ($0.030 / $0.030 per 1M tokens, 131K context)"
+  },
+  {
     "date": "2026-12-26",
     "type": "price_drop",
     "model_id": "~moonshotai/kimi-pro-latest:tee",
@@ -236,47 +278,5 @@
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "summary": "Price dropped 82% (blended $0.26 -> $0.047 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "summary": "Price dropped 17% (blended $0.071 -> $0.058 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "new",
-    "model_id": "google/gemini-nano-banana-3:batch",
-    "model_name": "Google: Nano Banana 3 (batch)",
-    "summary": "Added to index ($0.75 / $3.75 per 1M tokens, 131K context)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "~deepseek/deepseek-flash-latest",
-    "model_name": "DeepSeek: DeepSeek Flash Latest",
-    "summary": "Price dropped 82% (blended $0.26 -> $0.047 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "~z-ai/glm-flash-latest",
-    "model_name": "Z.ai: GLM Flash Latest",
-    "summary": "Price dropped 49% (blended $0.23 -> $0.12 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "z-ai/glm-5.3-flash",
-    "model_name": "Z.ai: GLM 5.3 Flash",
-    "summary": "Price dropped 49% (blended $0.23 -> $0.12 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "z-ai/glm-5.1",
-    "model_name": "Z.ai: GLM 5.1",
-    "summary": "Price dropped 23% (blended $1.94 -> $1.48 / 1M)"
   }
 ]
