@@ -1,6 +1,27 @@
 [
   {
     "date": "2026-12-27",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+    "summary": "Price dropped 36% (blended $0.051 -> $0.033 / 1M)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2026-12-27",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-31b-it",
+    "model_name": "Google: Gemma 4 31B",
+    "summary": "Price dropped 68% (blended $0.25 -> $0.081 / 1M)"
+  },
+  {
+    "date": "2026-12-27",
     "type": "new",
     "model_id": "meta/muse-glimmer-1.5:tee",
     "model_name": "Meta: Muse Glimmer 1.5 (TEE)",
@@ -257,26 +278,5 @@
     "model_id": "moonshotai/kimi-k3.1-pro",
     "model_name": "MoonshotAI: Kimi K3.1 Pro",
     "summary": "Price dropped 21% (blended $2.83 -> $2.23 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "~deepseek/deepseek-flash-latest",
-    "model_name": "DeepSeek: DeepSeek Flash Latest",
-    "summary": "Price dropped 15% (blended $0.047 -> $0.040 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "summary": "Price dropped 82% (blended $0.26 -> $0.047 / 1M)"
   }
 ]
