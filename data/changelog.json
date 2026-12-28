@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-28",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Price dropped 85% (blended $0.26 -> $0.040 / 1M)"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "summary": "Price dropped 85% (blended $0.26 -> $0.040 / 1M)"
+  },
+  {
+    "date": "2026-12-28",
+    "type": "price_drop",
+    "model_id": "qwen/qwen3.8-27b",
+    "model_name": "Qwen: Qwen3.8 27B",
+    "summary": "Price dropped 12% (blended $0.61 -> $0.54 / 1M)"
+  },
+  {
     "date": "2026-12-27",
     "type": "price_drop",
     "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
@@ -257,26 +278,5 @@
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "summary": "Price dropped 15% (blended $0.047 -> $0.040 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "summary": "Price dropped 31% (blended $0.058 -> $0.040 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "~moonshotai/kimi-pro-latest",
-    "model_name": "MoonshotAI: Kimi Pro Latest",
-    "summary": "Price dropped 21% (blended $2.83 -> $2.23 / 1M)"
-  },
-  {
-    "date": "2026-12-23",
-    "type": "price_drop",
-    "model_id": "moonshotai/kimi-k3.1-pro",
-    "model_name": "MoonshotAI: Kimi K3.1 Pro",
-    "summary": "Price dropped 21% (blended $2.83 -> $2.23 / 1M)"
   }
 ]
