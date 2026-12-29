@@ -2,6 +2,20 @@
   {
     "date": "2026-12-29",
     "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "summary": "Price dropped 15% (blended $0.11 -> $0.096 / 1M)"
+  },
+  {
+    "date": "2026-12-29",
+    "type": "price_drop",
     "model_id": "deepseek/deepseek-v4.1-flash-1214",
     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
     "summary": "Price dropped 34% (blended $0.040 -> $0.026 / 1M)"
@@ -264,19 +278,5 @@
     "model_id": "google/gemma-4-31b-it",
     "model_name": "Google: Gemma 4 31B",
     "summary": "Price dropped 68% (blended $0.25 -> $0.081 / 1M)"
-  },
-  {
-    "date": "2026-12-24",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
-  },
-  {
-    "date": "2026-12-24",
-    "type": "price_drop",
-    "model_id": "meta-llama/llama-3.1-8b-instruct",
-    "model_name": "Meta: Llama 3.1 8B Instruct",
-    "summary": "Price dropped 57% (blended $0.058 -> $0.025 / 1M)"
   }
 ]
