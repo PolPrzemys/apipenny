@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-30",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5.3",
+    "model_name": "Z.ai: GLM 5.3",
+    "summary": "Price dropped 47% (blended $0.84 -> $0.45 / 1M)"
+  },
+  {
     "date": "2026-12-29",
     "type": "price_drop",
     "model_id": "minimax/minimax-m3.1-flash",
@@ -271,12 +278,5 @@
     "model_id": "google/gemma-4-26b-a4b-it",
     "model_name": "Google: Gemma 4 26B A4B ",
     "summary": "Price dropped 15% (blended $0.11 -> $0.096 / 1M)"
-  },
-  {
-    "date": "2026-12-25",
-    "type": "price_drop",
-    "model_id": "google/gemma-4-31b-it",
-    "model_name": "Google: Gemma 4 31B",
-    "summary": "Price dropped 68% (blended $0.25 -> $0.081 / 1M)"
   }
 ]
