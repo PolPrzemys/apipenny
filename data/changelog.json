@@ -2,6 +2,55 @@
   {
     "date": "2026-12-31",
     "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash-1214",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+    "summary": "Price dropped 50% (blended $0.53 -> $0.26 / 1M)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "price_drop",
+    "model_id": "qwen/qwen4-35b-a3b",
+    "model_name": "Qwen: Qwen4 35B A3B",
+    "summary": "Price dropped 61% (blended $0.14 -> $0.053 / 1M)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "new",
+    "model_id": "z-ai/glm-5.4:tee",
+    "model_name": "Z.ai: GLM 5.4 (TEE)",
+    "summary": "Added to index ($1.40 / $4.40 per 1M tokens, 262K context)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "price_drop",
+    "model_id": "amazon/ergo-1.0:batch",
+    "model_name": "Amazon Ergo (batch)",
+    "summary": "Price dropped 12% (blended $0.75 -> $0.66 / 1M)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "price_drop",
+    "model_id": "~deepseek/deepseek-flash-latest",
+    "model_name": "DeepSeek: DeepSeek Flash Latest",
+    "summary": "Price dropped 50% (blended $0.53 -> $0.26 / 1M)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "price_drop",
+    "model_id": "~z-ai/glm-latest:tee",
+    "model_name": "Z.ai: GLM Latest (TEE)",
+    "summary": "Price dropped 23% (blended $2.79 -> $2.15 / 1M)"
+  },
+  {
+    "date": "2026-12-31",
+    "type": "price_drop",
     "model_id": "qwen/qwen3.8-27b:batch",
     "model_name": "Qwen: Qwen3.8 27B (batch)",
     "summary": "Price dropped 25% (blended $0.62 -> $0.47 / 1M)"
@@ -229,54 +278,5 @@
     "model_id": "~moonshotai/kimi-pro-latest:tee",
     "model_name": "MoonshotAI: Kimi Pro Latest (TEE)",
     "summary": "Price dropped 50% (blended $8.00 -> $4.00 / 1M)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "price_drop",
-    "model_id": "moonshotai/kimi-k3.1-pro:tee",
-    "model_name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
-    "summary": "Price dropped 50% (blended $8.00 -> $4.00 / 1M)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash",
-    "summary": "Price dropped 60% (blended $0.25 -> $0.098 / 1M)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "new",
-    "model_id": "qwen/qwen3-coder-next:tee",
-    "model_name": "Qwen: Qwen3 Coder Next (TEE)",
-    "summary": "Added to index ($0.11 / $0.80 per 1M tokens, 262K context)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "new",
-    "model_id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
-    "model_name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
-    "summary": "Added to index ($0.10 / $0.32 per 1M tokens, 262K context)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "new",
-    "model_id": "tencent/hy4.1-flash:tee",
-    "model_name": "Tencent: Hy4.1 flash (TEE)",
-    "summary": "Added to index ($0.15 / $0.60 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-26",
-    "type": "price_drop",
-    "model_id": "google/gemma-4-26b-a4b-it",
-    "model_name": "Google: Gemma 4 26B A4B ",
-    "summary": "Price dropped 25% (blended $0.11 -> $0.084 / 1M)"
   }
 ]
