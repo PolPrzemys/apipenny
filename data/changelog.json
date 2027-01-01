@@ -1,6 +1,34 @@
 [
   {
     "date": "2027-01-01",
+    "type": "new",
+    "model_id": "river/river-1-base",
+    "model_name": "River: River-1 Base",
+    "summary": "Added to index ($1.00 / $5.00 per 1M tokens, 1M context)"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-31b-it",
+    "model_name": "Google: Gemma 4 31B",
+    "summary": "Price dropped 48% (blended $0.092 -> $0.048 / 1M)"
+  },
+  {
+    "date": "2027-01-01",
+    "type": "price_drop",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_name": "Meta: Llama 3.1 8B Instruct",
+    "summary": "Price dropped 57% (blended $0.058 -> $0.025 / 1M)"
+  },
+  {
+    "date": "2027-01-01",
     "type": "price_drop",
     "model_id": "google/gemma-4-26b-a4b-it",
     "model_name": "Google: Gemma 4 26B A4B ",
@@ -250,33 +278,5 @@
     "model_id": "minimax/minimax-m3.1-flash",
     "model_name": "MiniMax: MiniMax M3.1 Flash",
     "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
-  },
-  {
-    "date": "2026-12-27",
-    "type": "price_drop",
-    "model_id": "google/gemma-4-31b-it",
-    "model_name": "Google: Gemma 4 31B",
-    "summary": "Price dropped 68% (blended $0.25 -> $0.081 / 1M)"
-  },
-  {
-    "date": "2026-12-27",
-    "type": "new",
-    "model_id": "meta/muse-glimmer-1.5:tee",
-    "model_name": "Meta: Muse Glimmer 1.5 (TEE)",
-    "summary": "Added to index ($0.30 / $1.20 per 1M tokens, 1M context)"
-  },
-  {
-    "date": "2026-12-27",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "summary": "Price dropped 11% (blended $0.057 -> $0.051 / 1M)"
-  },
-  {
-    "date": "2026-12-27",
-    "type": "new",
-    "model_id": "deepseek/deepseek-v3.2:tee",
-    "model_name": "DeepSeek: DeepSeek V3.2 (TEE)",
-    "summary": "Added to index ($1.42 / $4.70 per 1M tokens, 164K context)"
   }
 ]
