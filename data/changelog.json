@@ -1,5 +1,40 @@
 [
   {
+    "date": "2027-01-02",
+    "type": "price_drop",
+    "model_id": "river/river-1-base",
+    "model_name": "River: River-1 Base",
+    "summary": "Price dropped 50% (blended $2.00 -> $1.00 / 1M)"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "new",
+    "model_id": "upstage/solar-mini4",
+    "model_name": "Upstage: Solar Mini 4",
+    "summary": "Added to index ($0.050 / $0.20 per 1M tokens, 524K context)"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "price_drop",
+    "model_id": "deepseek/deepseek-v4.1-flash",
+    "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+    "summary": "Price dropped 60% (blended $0.25 -> $0.098 / 1M)"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "price_drop",
+    "model_id": "z-ai/glm-5.1",
+    "model_name": "Z.ai: GLM 5.1",
+    "summary": "Price dropped 39% (blended $3.01 -> $1.83 / 1M)"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "price_drop",
+    "model_id": "google/gemma-4-26b-a4b-it",
+    "model_name": "Google: Gemma 4 26B A4B ",
+    "summary": "Price dropped 39% (blended $0.089 -> $0.055 / 1M)"
+  },
+  {
     "date": "2027-01-01",
     "type": "new",
     "model_id": "river/river-1-base",
@@ -243,40 +278,5 @@
     "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "model_name": "Venice: Uncensored",
     "summary": "Price dropped 50% (blended $0.38 -> $0.19 / 1M)"
-  },
-  {
-    "date": "2026-12-28",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-    "summary": "Price dropped 85% (blended $0.26 -> $0.040 / 1M)"
-  },
-  {
-    "date": "2026-12-28",
-    "type": "price_drop",
-    "model_id": "~deepseek/deepseek-flash-latest",
-    "model_name": "DeepSeek: DeepSeek Flash Latest",
-    "summary": "Price dropped 85% (blended $0.26 -> $0.040 / 1M)"
-  },
-  {
-    "date": "2026-12-28",
-    "type": "price_drop",
-    "model_id": "qwen/qwen3.8-27b",
-    "model_name": "Qwen: Qwen3.8 27B",
-    "summary": "Price dropped 12% (blended $0.61 -> $0.54 / 1M)"
-  },
-  {
-    "date": "2026-12-27",
-    "type": "price_drop",
-    "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
-    "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-    "summary": "Price dropped 36% (blended $0.051 -> $0.033 / 1M)"
-  },
-  {
-    "date": "2026-12-27",
-    "type": "price_drop",
-    "model_id": "minimax/minimax-m3.1-flash",
-    "model_name": "MiniMax: MiniMax M3.1 Flash",
-    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
   }
 ]
