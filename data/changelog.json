@@ -2,6 +2,20 @@
   {
     "date": "2027-01-02",
     "type": "price_drop",
+    "model_id": "minimax/minimax-m3.1-flash",
+    "model_name": "MiniMax: MiniMax M3.1 Flash",
+    "summary": "Price dropped 50% (blended $0.26 -> $0.13 / 1M)"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "price_drop",
+    "model_id": "meta-llama/llama-3.1-8b-instruct",
+    "model_name": "Meta: Llama 3.1 8B Instruct",
+    "summary": "Price dropped 57% (blended $0.058 -> $0.025 / 1M)"
+  },
+  {
+    "date": "2027-01-02",
+    "type": "price_drop",
     "model_id": "river/river-1-base",
     "model_name": "River: River-1 Base",
     "summary": "Price dropped 50% (blended $2.00 -> $1.00 / 1M)"
@@ -264,19 +278,5 @@
     "model_id": "google/gemma-4-26b-a4b-it",
     "model_name": "Google: Gemma 4 26B A4B ",
     "summary": "Price dropped 15% (blended $0.11 -> $0.096 / 1M)"
-  },
-  {
-    "date": "2026-12-28",
-    "type": "price_drop",
-    "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
-    "model_name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-    "summary": "Price dropped 53% (blended $0.26 -> $0.12 / 1M)"
-  },
-  {
-    "date": "2026-12-28",
-    "type": "price_drop",
-    "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
-    "model_name": "Venice: Uncensored",
-    "summary": "Price dropped 50% (blended $0.38 -> $0.19 / 1M)"
   }
 ]
